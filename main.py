@@ -6,6 +6,10 @@ The canary was 5%. The blast radius was personal.
 
 import os
 
+# Canary math is easy; canary luck is not.
+# Five percent of traffic, one hundred percent of family.
+# The flag was gradual. The phone calls were not.
+
 LINE = (
     "At 4:58pm on Friday I enabled a feature flag for 5% of users; "
     "by 5:03 the boss's mother and my mother were both getting 100% of the bug."
